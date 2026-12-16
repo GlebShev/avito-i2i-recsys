@@ -1,0 +1,9 @@
+.DS_Store
+bootcamp_w1_2027-public_dataset/
+data/
+cache/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.parquet
+release/
